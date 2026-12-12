@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WindowsPerformanceRecorder Version="1.0" Author="nyc-route-benchmark">
+  <Profiles>
+    <SystemCollector Id="RouteCollector" Name="RoutePMU">
+      <BufferSize Value="128"/>
+      <Buffers Value="128"/>
+    </SystemCollector>
+    <SystemProvider Id="RouteProvider">
+      <Keywords>
+        <Keyword Value="ProcessThread"/>
+        <Keyword Value="Loader"/>
+        <Keyword Value="PmcProfile"/>
+      </Keywords>
+    </SystemProvider>
+    <HardwareCounter Id="RouteCounters">
+      <SampledCounters>
+        <SampledCounter Value="TotalCycles" Interval="10000000"/>
+        <SampledCounter Value="FRRetiredx86Instructions" Interval="2000000"/>
+        <SampledCounter Value="DcacheMisses" Interval="100000"/>
+        <SampledCounter Value="CacheMisses" Interval="100000"/>
+        <SampledCounter Value="FRRetiredBranchesMispredicted" Interval="20000"/>
+      </SampledCounters>
+    </HardwareCounter>
+    <Profile Id="RoutePmu.Verbose.File" Name="RoutePmu" Description="Route query PMC sampling" DetailLevel="Verbose" LoggingMode="File">
+      <Collectors>
+        <SystemCollectorId Value="RouteCollector">
+          <SystemProviderId Value="RouteProvider"/>
+          <HardwareCounterId Value="RouteCounters"/>
+        </SystemCollectorId>
+      </Collectors>
+    </Profile>
+  </Profiles>
+</WindowsPerformanceRecorder>

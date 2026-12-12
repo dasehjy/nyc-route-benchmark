@@ -1,0 +1,10 @@
+Dijkstra 9
+Dijkstra;Csr::neighbors 4
+Dijkstra;Frontier free;Deallocation;ucrtbase.dll;ntdll.dll 360
+Dijkstra;Frontier free;Priority queue;Deallocation;ucrtbase.dll;ntdll.dll 1
+Dijkstra;Frontier setup;Allocation;ucrtbase.dll;ntdll.dll 40
+Dijkstra;Frontier setup;Distance fill 1982
+Dijkstra;Priority queue;Heap sift 6
+Dijkstra;Relaxation 1
+Dijkstra;Relaxation;Priority queue 2
+Dijkstra;Relaxation;Priority queue;Allocation;ucrtbase.dll;ntdll.dll 3

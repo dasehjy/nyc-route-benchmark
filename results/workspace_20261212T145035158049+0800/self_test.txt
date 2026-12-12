@@ -1,0 +1,1 @@
+PASS: frozen solver checks, generation wrap, and 3888 reused query work/answer comparisons

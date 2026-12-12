@@ -1,0 +1,86 @@
+{
+  "status": "passed",
+  "formal_batch": "formal_20261206T150315528877+0800",
+  "graph_sha256": "b3454fcb2f3680d85347727439d7ebb52c3f2550f2b5b268323fc9409ec76ecd",
+  "source_sha256": {
+    "route_bench.cpp": "ea859e8ddeb77fdd1f891f47a3d98b0081f402064adc79dacac5c829d06654c7",
+    "workspace_bench.cpp": "a025b5ef9b7234460cae700979ad65ed03e9f0837bc5ae1759aa342b51487dbe",
+    "workspace_experiment.py": "02dca359aeca9598c5e67f6be17cebaacb54f7026bb7282b91b0221bfab18254"
+  },
+  "binary_sha256": "a29ac4f5c6a7bbd0ba042e267614ec022bf3b7ca876854a8a581ee22ad1e24cf",
+  "build": [
+    "g++",
+    "-std=c++20",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic",
+    "-Werror",
+    "workspace_bench.cpp",
+    "-o",
+    "build\\workspace_20261212T145035158049+0800\\workspace_bench.exe",
+    "-lpsapi"
+  ],
+  "compiler": "g++ (Rev6, Built by MSYS2 project) 16.2.0",
+  "seed": 2026121207,
+  "environment_before": {
+    "recorded_at": "2026-12-12T14:50:39.236317+08:00",
+    "os": "Windows-11-10.0.26300-SP0",
+    "architecture": "AMD64",
+    "logical_processors": 32,
+    "process_cpu_count": 32,
+    "python": "3.13.5",
+    "platform_details": {
+      "cpu_model": "AMD Ryzen 9 9955HX 16-Core Processor",
+      "physical_memory_bytes": 16305209344,
+      "available_memory_bytes": 3550191616,
+      "power_scheme": "电源方案 GUID: 64a64f24-65b9-4b56-befd-5ec1eaced9b3  (Silent)",
+      "ac_online": true,
+      "battery_pct": 100,
+      "battery_saver": false,
+      "system_one_second_cpu_busy_pct": 6.82
+    }
+  },
+  "candidate_pool_by_bin": {
+    "10": 295,
+    "100": 374,
+    "1000": 399,
+    "10000": 170,
+    "100000": 207
+  },
+  "environment_after": {
+    "recorded_at": "2026-12-12T14:52:53.982836+08:00",
+    "os": "Windows-11-10.0.26300-SP0",
+    "architecture": "AMD64",
+    "logical_processors": 32,
+    "process_cpu_count": 32,
+    "python": "3.13.5",
+    "platform_details": {
+      "cpu_model": "AMD Ryzen 9 9955HX 16-Core Processor",
+      "physical_memory_bytes": 16305209344,
+      "available_memory_bytes": 5176725504,
+      "power_scheme": "电源方案 GUID: 64a64f24-65b9-4b56-befd-5ec1eaced9b3  (Silent)",
+      "ac_online": true,
+      "battery_pct": 100,
+      "battery_saver": false,
+      "system_one_second_cpu_busy_pct": 13.0
+    }
+  },
+  "artifact_sha256": {
+    "cohort.csv": "08b7309704051a49302dc4f4ba0fa49ef38bf9dc4bc7623d7259a4f1cfc4d87b",
+    "process_memory.csv": "b31a6f21cffe67b861225719f7cc01eb61f1c27b535213c5fa74cbba36cdb1f1",
+    "schedule.txt": "4bdd93d697de37069d7061c087037668a016e5c4b8fa80aab1fcf3dc5de0d8bb",
+    "self_test.txt": "caf7e714bb6bdc382874692cb4249e5f1d1d224556dba1af4a19fb123646cd6b",
+    "warmup.csv": "4970646d0a3ac7d76c6020b2c14a6ab794172c037ba7f7d497b6706918c8f24c",
+    "warmup_schedule.txt": "468d8677b543245eb4ee18635a4273bdc77081ac68b0ab8f890451302509a4fc",
+    "work_candidates.csv": "e49e1fc33e790aa8fe0fed5fe7653109b92b06545908f5149e4d173dc52cc303",
+    "work_candidates.txt": "2706f3527a66d496f8cd2d422dca5bb4162333c20f775e263de96186d3795866",
+    "work_classification.csv": "60a2c228cf9cf428a3fc15025868dcf7181a17f8264f9661b9877a8d609838c8",
+    "work_cohort.csv": "d0c3e0193ce0f600c7fcf4845c094a08e252fe39426014c53df65aa818df7375",
+    "work_schedule.txt": "be2e7cdf444b4258f6cbec2e29df2a0920c4665e154a959f39ff241103775cdb",
+    "work_sweep.csv": "8bb9695db22c880ad1625c423798f3587d70f792ec5bc06a2005cf03c609e1aa",
+    "work_sweep_heap.txt": "f4e9d6a86fc0844e007ec030dfdaa48ecbd0b686d10b422a3b7300ad6cd71f84",
+    "workspace.csv": "227381e6c1d7a59a562b59b4f31d36f479b98a1e7c2612f05931f834ae659f1d",
+    "workspace_heap.txt": "f4e9d6a86fc0844e007ec030dfdaa48ecbd0b686d10b422a3b7300ad6cd71f84"
+  }
+}

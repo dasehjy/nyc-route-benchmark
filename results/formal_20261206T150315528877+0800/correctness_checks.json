@@ -1,0 +1,128 @@
+{
+  "fixtures": [
+    "PASS: 20 directed fixture cases",
+    "PASS: 3888 comparisons to Floyd-Warshall on 12 directed graphs"
+  ],
+  "independent_solver_pairs": [
+    {
+      "query": 1070,
+      "source": 148188,
+      "target": 148170,
+      "origin": "local_walk",
+      "distance": 425,
+      "stratum": "short",
+      "reference_distance": 425,
+      "match": true
+    },
+    {
+      "query": 870,
+      "source": 191734,
+      "target": 191748,
+      "origin": "local_walk",
+      "distance": 3515,
+      "stratum": "short",
+      "reference_distance": 3515,
+      "match": true
+    },
+    {
+      "query": 1195,
+      "source": 182347,
+      "target": 182325,
+      "origin": "local_walk",
+      "distance": 6050,
+      "stratum": "short",
+      "reference_distance": 6050,
+      "match": true
+    },
+    {
+      "query": 1099,
+      "source": 29824,
+      "target": 30980,
+      "origin": "local_walk",
+      "distance": 19321,
+      "stratum": "short",
+      "reference_distance": 19321,
+      "match": true
+    },
+    {
+      "query": 272,
+      "source": 37174,
+      "target": 110476,
+      "origin": "uniform",
+      "distance": 97179,
+      "stratum": "medium",
+      "reference_distance": 97179,
+      "match": true
+    },
+    {
+      "query": 544,
+      "source": 149308,
+      "target": 203077,
+      "origin": "uniform",
+      "distance": 243354,
+      "stratum": "medium",
+      "reference_distance": 243354,
+      "match": true
+    },
+    {
+      "query": 229,
+      "source": 93842,
+      "target": 53855,
+      "origin": "uniform",
+      "distance": 364855,
+      "stratum": "medium",
+      "reference_distance": 364855,
+      "match": true
+    },
+    {
+      "query": 769,
+      "source": 140687,
+      "target": 73386,
+      "origin": "uniform",
+      "distance": 481902,
+      "stratum": "medium",
+      "reference_distance": 481902,
+      "match": true
+    },
+    {
+      "query": 431,
+      "source": 8818,
+      "target": 144521,
+      "origin": "uniform",
+      "distance": 485455,
+      "stratum": "long",
+      "reference_distance": 485455,
+      "match": true
+    },
+    {
+      "query": 249,
+      "source": 127931,
+      "target": 159312,
+      "origin": "uniform",
+      "distance": 604618,
+      "stratum": "long",
+      "reference_distance": 604618,
+      "match": true
+    },
+    {
+      "query": 263,
+      "source": 158522,
+      "target": 31272,
+      "origin": "uniform",
+      "distance": 771069,
+      "stratum": "long",
+      "reference_distance": 771069,
+      "match": true
+    },
+    {
+      "query": 344,
+      "source": 239144,
+      "target": 81810,
+      "origin": "uniform",
+      "distance": 1210043,
+      "stratum": "long",
+      "reference_distance": 1210043,
+      "match": true
+    }
+  ]
+}

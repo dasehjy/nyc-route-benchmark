@@ -1,0 +1,359 @@
+{
+  "windows": {
+    "short_C_1": {
+      "samples": 1202,
+      "counts": {
+        "distance_fill": 973,
+        "frontier_release": 194,
+        "distance_allocate": 23,
+        "search_other": 6,
+        "priority_queue": 6
+      },
+      "neighbor_view_samples": 1,
+      "thread_cpu_wall_ratio": 0.9714408827305422,
+      "suspend_capture_wall_ratio": 0.012287979427981424
+    },
+    "long_A_1": {
+      "samples": 1694,
+      "counts": {
+        "priority_queue": 789,
+        "search_other": 868,
+        "distance_fill": 32,
+        "frontier_release": 4,
+        "distance_allocate": 1
+      },
+      "neighbor_view_samples": 282,
+      "thread_cpu_wall_ratio": 0.9633448139822356,
+      "suspend_capture_wall_ratio": 0.010846297046040211
+    },
+    "long_C_1": {
+      "samples": 1329,
+      "counts": {
+        "priority_queue": 885,
+        "frontier_release": 10,
+        "search_other": 403,
+        "distance_fill": 31
+      },
+      "neighbor_view_samples": 50,
+      "thread_cpu_wall_ratio": 0.9821958916539426,
+      "suspend_capture_wall_ratio": 0.011154693404563128
+    },
+    "short_D_1": {
+      "samples": 1215,
+      "counts": {
+        "distance_fill": 1028,
+        "frontier_release": 166,
+        "priority_queue": 2,
+        "search_other": 4,
+        "distance_allocate": 15
+      },
+      "neighbor_view_samples": 2,
+      "thread_cpu_wall_ratio": 0.9644491972225451,
+      "suspend_capture_wall_ratio": 0.011878890688767135
+    },
+    "short_B_1": {
+      "samples": 1209,
+      "counts": {
+        "distance_fill": 1006,
+        "frontier_release": 177,
+        "search_other": 8,
+        "distance_allocate": 18
+      },
+      "neighbor_view_samples": 3,
+      "thread_cpu_wall_ratio": 0.9510472470793059,
+      "suspend_capture_wall_ratio": 0.012008988961815124
+    },
+    "long_B_1": {
+      "samples": 1524,
+      "counts": {
+        "priority_queue": 612,
+        "search_other": 839,
+        "distance_fill": 49,
+        "distance_allocate": 9,
+        "frontier_release": 15
+      },
+      "neighbor_view_samples": 223,
+      "thread_cpu_wall_ratio": 0.9710810394711057,
+      "suspend_capture_wall_ratio": 0.011925130841738355
+    },
+    "short_A_1": {
+      "samples": 1195,
+      "counts": {
+        "distance_fill": 997,
+        "frontier_release": 175,
+        "search_other": 8,
+        "priority_queue": 8,
+        "distance_allocate": 7
+      },
+      "neighbor_view_samples": 1,
+      "thread_cpu_wall_ratio": 0.9893355424318317,
+      "suspend_capture_wall_ratio": 0.011951971053045386
+    },
+    "long_D_1": {
+      "samples": 1235,
+      "counts": {
+        "priority_queue": 638,
+        "search_other": 505,
+        "distance_allocate": 14,
+        "distance_fill": 65,
+        "frontier_release": 13
+      },
+      "neighbor_view_samples": 64,
+      "thread_cpu_wall_ratio": 0.9807901140541209,
+      "suspend_capture_wall_ratio": 0.011385096797810601
+    },
+    "long_D_2": {
+      "samples": 1232,
+      "counts": {
+        "search_other": 492,
+        "priority_queue": 643,
+        "distance_fill": 75,
+        "frontier_release": 11,
+        "distance_allocate": 11
+      },
+      "neighbor_view_samples": 90,
+      "thread_cpu_wall_ratio": 0.967041205318446,
+      "suspend_capture_wall_ratio": 0.010995373173388358
+    },
+    "short_A_2": {
+      "samples": 1211,
+      "counts": {
+        "distance_fill": 1017,
+        "frontier_release": 157,
+        "search_other": 10,
+        "distance_allocate": 18,
+        "priority_queue": 9
+      },
+      "neighbor_view_samples": 1,
+      "thread_cpu_wall_ratio": 0.9855164161892629,
+      "suspend_capture_wall_ratio": 0.01181169515900679
+    },
+    "long_A_2": {
+      "samples": 1721,
+      "counts": {
+        "priority_queue": 818,
+        "search_other": 856,
+        "distance_fill": 34,
+        "frontier_release": 10,
+        "outside_solver": 1,
+        "distance_allocate": 2
+      },
+      "neighbor_view_samples": 300,
+      "thread_cpu_wall_ratio": 0.9728099882320135,
+      "suspend_capture_wall_ratio": 0.011302370609146762
+    },
+    "long_C_2": {
+      "samples": 1340,
+      "counts": {
+        "search_other": 440,
+        "priority_queue": 862,
+        "distance_fill": 26,
+        "distance_allocate": 2,
+        "frontier_release": 10
+      },
+      "neighbor_view_samples": 66,
+      "thread_cpu_wall_ratio": 0.9559630659412995,
+      "suspend_capture_wall_ratio": 0.010968527630430762
+    },
+    "short_C_2": {
+      "samples": 1206,
+      "counts": {
+        "distance_fill": 1009,
+        "frontier_release": 167,
+        "priority_queue": 5,
+        "search_other": 8,
+        "distance_allocate": 17
+      },
+      "neighbor_view_samples": 3,
+      "thread_cpu_wall_ratio": 0.9357190432271696,
+      "suspend_capture_wall_ratio": 0.012373296342161973
+    },
+    "short_B_2": {
+      "samples": 1212,
+      "counts": {
+        "distance_fill": 1022,
+        "frontier_release": 168,
+        "distance_allocate": 17,
+        "search_other": 4,
+        "outside_solver": 1
+      },
+      "neighbor_view_samples": 2,
+      "thread_cpu_wall_ratio": 0.9662981290978027,
+      "suspend_capture_wall_ratio": 0.012137983585256959
+    },
+    "long_B_2": {
+      "samples": 1538,
+      "counts": {
+        "search_other": 852,
+        "priority_queue": 596,
+        "distance_fill": 58,
+        "distance_allocate": 15,
+        "frontier_release": 17
+      },
+      "neighbor_view_samples": 257,
+      "thread_cpu_wall_ratio": 0.9632377742935394,
+      "suspend_capture_wall_ratio": 0.011570870597223027
+    },
+    "short_D_2": {
+      "samples": 1206,
+      "counts": {
+        "distance_fill": 990,
+        "frontier_release": 191,
+        "priority_queue": 5,
+        "search_other": 5,
+        "distance_allocate": 15
+      },
+      "neighbor_view_samples": 1,
+      "thread_cpu_wall_ratio": 0.9707885561817476,
+      "suspend_capture_wall_ratio": 0.011779515852168004
+    }
+  },
+  "combined": {
+    "short_C": {
+      "samples": 2408,
+      "counts": {
+        "distance_fill": 1982,
+        "frontier_release": 361,
+        "distance_allocate": 40,
+        "search_other": 14,
+        "priority_queue": 11
+      },
+      "neighbor_view_samples": 4,
+      "percent": {
+        "distance_fill": 82.30897009966777,
+        "frontier_release": 14.991694352159469,
+        "distance_allocate": 1.6611295681063123,
+        "search_other": 0.5813953488372093,
+        "priority_queue": 0.4568106312292359
+      }
+    },
+    "long_A": {
+      "samples": 3415,
+      "counts": {
+        "priority_queue": 1607,
+        "search_other": 1724,
+        "distance_fill": 66,
+        "frontier_release": 14,
+        "distance_allocate": 3,
+        "outside_solver": 1
+      },
+      "neighbor_view_samples": 582,
+      "percent": {
+        "priority_queue": 47.05710102489019,
+        "search_other": 50.48316251830161,
+        "distance_fill": 1.9326500732064422,
+        "frontier_release": 0.40995607613469986,
+        "distance_allocate": 0.08784773060029283,
+        "outside_solver": 0.029282576866764276
+      }
+    },
+    "long_C": {
+      "samples": 2669,
+      "counts": {
+        "priority_queue": 1747,
+        "frontier_release": 20,
+        "search_other": 843,
+        "distance_fill": 57,
+        "distance_allocate": 2
+      },
+      "neighbor_view_samples": 116,
+      "percent": {
+        "priority_queue": 65.45522667665793,
+        "frontier_release": 0.7493443237167479,
+        "search_other": 31.584863244660923,
+        "distance_fill": 2.1356313225927313,
+        "distance_allocate": 0.07493443237167478
+      }
+    },
+    "short_D": {
+      "samples": 2421,
+      "counts": {
+        "distance_fill": 2018,
+        "frontier_release": 357,
+        "priority_queue": 7,
+        "search_other": 9,
+        "distance_allocate": 30
+      },
+      "neighbor_view_samples": 3,
+      "percent": {
+        "distance_fill": 83.35398595621643,
+        "frontier_release": 14.745972738537795,
+        "priority_queue": 0.28913672036348614,
+        "search_other": 0.37174721189591076,
+        "distance_allocate": 1.2391573729863692
+      }
+    },
+    "short_B": {
+      "samples": 2421,
+      "counts": {
+        "distance_fill": 2028,
+        "frontier_release": 345,
+        "search_other": 12,
+        "distance_allocate": 35,
+        "outside_solver": 1
+      },
+      "neighbor_view_samples": 5,
+      "percent": {
+        "distance_fill": 83.76703841387857,
+        "frontier_release": 14.250309789343246,
+        "search_other": 0.49566294919454773,
+        "distance_allocate": 1.4456836018174308,
+        "outside_solver": 0.041305245766212306
+      }
+    },
+    "long_B": {
+      "samples": 3062,
+      "counts": {
+        "priority_queue": 1208,
+        "search_other": 1691,
+        "distance_fill": 107,
+        "distance_allocate": 24,
+        "frontier_release": 32
+      },
+      "neighbor_view_samples": 480,
+      "percent": {
+        "priority_queue": 39.45133899412149,
+        "search_other": 55.22534291312867,
+        "distance_fill": 3.4944480731548007,
+        "distance_allocate": 0.7838014369693012,
+        "frontier_release": 1.0450685826257349
+      }
+    },
+    "short_A": {
+      "samples": 2406,
+      "counts": {
+        "distance_fill": 2014,
+        "frontier_release": 332,
+        "search_other": 18,
+        "priority_queue": 17,
+        "distance_allocate": 25
+      },
+      "neighbor_view_samples": 2,
+      "percent": {
+        "distance_fill": 83.70739817123857,
+        "frontier_release": 13.798836242726518,
+        "search_other": 0.7481296758104738,
+        "priority_queue": 0.7065669160432253,
+        "distance_allocate": 1.0390689941812137
+      }
+    },
+    "long_D": {
+      "samples": 2467,
+      "counts": {
+        "priority_queue": 1281,
+        "search_other": 997,
+        "distance_allocate": 25,
+        "distance_fill": 140,
+        "frontier_release": 24
+      },
+      "neighbor_view_samples": 154,
+      "percent": {
+        "priority_queue": 51.925415484394,
+        "search_other": 40.41345764085934,
+        "distance_allocate": 1.0133765707336846,
+        "distance_fill": 5.674908796108634,
+        "frontier_release": 0.9728415079043372
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+Dijkstra 824
+Dijkstra;Frontier free;Deallocation;ucrtbase.dll;ntdll.dll 14
+Dijkstra;Frontier setup;Allocation;ucrtbase.dll;ntdll.dll 3
+Dijkstra;Frontier setup;Distance fill 66
+Dijkstra;Frontier::discard_stale 64
+Dijkstra;Frontier::discard_stale;Priority queue;Heap sift 212
+Dijkstra;Lists::neighbors 582
+Dijkstra;Priority queue;Heap sift 1202
+Dijkstra;Relaxation 254
+Dijkstra;Relaxation;Priority queue 89
+Dijkstra;Relaxation;Priority queue;Heap sift 104
+Outside solver 1

@@ -1,0 +1,64 @@
+{
+  "formal_measurements": false,
+  "queries_verified": 64,
+  "variants_verified": 4,
+  "groups": {
+    "A": {
+      "queries": 64,
+      "p50_ms": 16.6671,
+      "p95_ms": 26.7096,
+      "median_settled": 153534.5,
+      "median_scanned_arcs": 438419.0
+    },
+    "B": {
+      "queries": 64,
+      "p50_ms": 12.60315,
+      "p95_ms": 20.3405,
+      "median_settled": 102730.0,
+      "median_scanned_arcs": 288023.0
+    },
+    "C": {
+      "queries": 64,
+      "p50_ms": 13.54115,
+      "p95_ms": 21.3589,
+      "median_settled": 153534.5,
+      "median_scanned_arcs": 438419.0
+    },
+    "D": {
+      "queries": 64,
+      "p50_ms": 10.3292,
+      "p95_ms": 17.2217,
+      "median_settled": 102730.0,
+      "median_scanned_arcs": 288023.0
+    }
+  },
+  "fixture": "PASS: 20 directed fixture cases",
+  "graph": {
+    "source_url": "https://graphty.app/data/graph-samples/v1/road-ny.gsnp.gz",
+    "source_sha256": "a5703c970f993a33bd623846e0fdf2296fc833443ee1fcd3e301743d1cd7c979",
+    "graph_sha256": "b3454fcb2f3680d85347727439d7ebb52c3f2550f2b5b268323fc9409ec76ecd",
+    "nodes": 264346,
+    "directed_arcs": 733846,
+    "minimum_weight": 1,
+    "maximum_weight": 36946,
+    "weight_unit": "DIMACS integer distance unit"
+  },
+  "os": "Windows-11-10.0.26300-SP0",
+  "compiler": "g++ (Rev6, Built by MSYS2 project) 16.2.0",
+  "flags": [
+    "-std=c++20",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic",
+    "-Werror"
+  ],
+  "seed": 20261206,
+  "route_bench_cpp_sha256": "7e1dff06950a51defc06aac4944b8a8a3b8232d1e9a875633976de7701a9270d",
+  "layout_capacity_bytes": {
+    "forward_list": 12215072,
+    "reverse_list": 12215072,
+    "forward_csr": 6928156,
+    "reverse_csr": 6928156
+  }
+}

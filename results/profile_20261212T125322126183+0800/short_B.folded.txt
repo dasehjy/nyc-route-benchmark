@@ -1,0 +1,8 @@
+Bidirectional;Frontier free;Deallocation;ucrtbase.dll;ntdll.dll 344
+Bidirectional;Frontier free;Priority queue;Deallocation;ucrtbase.dll;ntdll.dll 1
+Bidirectional;Frontier setup;Allocation;ucrtbase.dll;ntdll.dll 35
+Bidirectional;Frontier setup;Distance fill 2028
+Bidirectional;expand 4
+Bidirectional;expand;Lists::neighbors 5
+Bidirectional;expand;Relaxation 3
+Outside solver 1

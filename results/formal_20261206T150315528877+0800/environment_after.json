@@ -1,0 +1,18 @@
+{
+  "recorded_at": "2026-12-06T15:04:21.594623+08:00",
+  "os": "Windows-11-10.0.26300-SP0",
+  "architecture": "AMD64",
+  "logical_processors": 32,
+  "process_cpu_count": 32,
+  "python": "3.13.5",
+  "platform_details": {
+    "cpu_model": "AMD Ryzen 9 9955HX 16-Core Processor",
+    "physical_memory_bytes": 16305209344,
+    "available_memory_bytes": 4207403008,
+    "power_scheme": "电源方案 GUID: 64a64f24-65b9-4b56-befd-5ec1eaced9b3  (Silent)",
+    "ac_online": true,
+    "battery_pct": 100,
+    "battery_saver": false,
+    "system_one_second_cpu_busy_pct": 7.7
+  }
+}

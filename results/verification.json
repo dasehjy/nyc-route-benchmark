@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "verified_at": "2026-12-06T15:08:12.996918+08:00",
+  "first": "formal_20261206T150315528877+0800",
+  "first_records": 6000,
+  "checks": [
+    "input and source hashes",
+    "unique candidate and cohort membership",
+    "frozen order and warmups",
+    "all recorded distances and equal search work at identical algorithms",
+    "independent P50/P95 recomputation, per-round ratios and per-query wins",
+    "environment snapshots"
+  ],
+  "repeat": "formal_20261206T150515464453+0800",
+  "repeat_records": 6000,
+  "frozen_inputs_and_sources_identical": true,
+  "distances_and_work_counters_identical": true,
+  "fixed_graph_capacity_identical": true,
+  "p95_speedup_A_over_D": {
+    "short": {
+      "first": 0.5561581920903955,
+      "repeat": 0.5041740924866335
+    },
+    "medium": {
+      "first": 1.8531861665745313,
+      "repeat": 1.7771208848502906
+    },
+    "long": {
+      "first": 1.3952063182865795,
+      "repeat": 1.4409092030899084
+    },
+    "all": {
+      "first": 1.4883697747059215,
+      "repeat": 1.4732459149132378
+    }
+  }
+}

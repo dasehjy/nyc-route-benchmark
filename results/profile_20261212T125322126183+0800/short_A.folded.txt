@@ -1,0 +1,12 @@
+Dijkstra 14
+Dijkstra;Frontier free;Deallocation;ucrtbase.dll;ntdll.dll 332
+Dijkstra;Frontier setup;Allocation;ucrtbase.dll;ntdll.dll 25
+Dijkstra;Frontier setup;Distance fill 2014
+Dijkstra;Frontier setup;Priority queue;Allocation;ucrtbase.dll;ntdll.dll 2
+Dijkstra;Frontier::discard_stale;Priority queue;Heap sift 2
+Dijkstra;Lists::neighbors 2
+Dijkstra;Priority queue;Heap sift 6
+Dijkstra;Relaxation 2
+Dijkstra;Relaxation;Priority queue 1
+Dijkstra;Relaxation;Priority queue;Allocation;ucrtbase.dll;ntdll.dll 3
+Dijkstra;Relaxation;Priority queue;Heap sift 3
